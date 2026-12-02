@@ -1,1 +1,1 @@
-<img align="center" src="https://streak-stats.demolab.com/?user=itsjavohir&theme=tokyonight" />
+<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=itsjavohir&theme=tokyo-night" />
